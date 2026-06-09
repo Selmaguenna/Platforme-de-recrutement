@@ -1,0 +1,6 @@
+{
+  "name": "Plateforme de Recrutement",
+  "description": "Une plateforme de recrutement moderne et responsive pour postuler à des offres d'emploi, présenter des profils candidats et piloter le suivi des candidatures côté RH de façon 100% interactive.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
